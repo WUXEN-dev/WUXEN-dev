@@ -1,45 +1,72 @@
-# WUXEN
+<div align="center">
 
-Empresa de desarrollo de software ubicada en Bogotá, Colombia.
+#  WUXEN
 
-Construimos soluciones digitales funcionales, escalables e inteligentes para startups, pymes y empresas en crecimiento.
+### Construimos software funcional, escalable e inteligente.
 
-## Qué hacemos
+**Web · Apps · ERP · Automatización · IA · SaaS**
 
-- Plataformas web a medida
-- Aplicaciones móviles
-- Sistemas empresariales y módulos ERP
-- Automatización de procesos e integraciones
-- Soluciones con inteligencia artificial
-- Productos digitales propios (SaaS)
+📍 Bogotá, Colombia  
+📩 wuxen.devs@gmail.com
 
-## Enfoque
+---
 
-En WUXEN combinamos ingeniería de software, pensamiento de producto y ejecución de negocio para convertir necesidades técnicas en sistemas digitales útiles, rentables y escalables.
+</div>
 
-Trabajamos con empresas que necesitan lanzar MVPs, digitalizar operaciones, automatizar procesos, integrar plataformas o construir nuevos productos tecnológicos.
+## 🚀 Qué hacemos
 
-## Stack tecnológico
+| Línea | Enfoque |
+|---|---|
+| **Plataformas web** | Sistemas a medida para operar, vender o gestionar procesos |
+| **Apps móviles** | Aplicaciones funcionales para usuarios, equipos o clientes |
+| **ERP y sistemas internos** | Módulos para controlar operaciones, datos y flujos de trabajo |
+| **Automatización** | Integraciones, workflows y reducción de tareas manuales |
+| **Inteligencia Artificial** | Asistentes, agentes, análisis y procesos inteligentes |
+| **SaaS propios** | Productos digitales creados y comercializados por WUXEN |
 
-React · Next.js · Node.js · Python · React Native · Flutter · PostgreSQL · MongoDB · APIs REST · GraphQL · OpenAI API · LangChain · n8n · Make · Zapier
+---
 
-## Cómo trabajamos
+## 🧠 Nuestro enfoque
 
-1. Levantamiento de requerimientos
-2. Definición de alcance y propuesta técnica
-3. Desarrollo iterativo con entregas parciales
-4. Despliegue, pruebas y documentación
-5. Mantenimiento o soporte continuo
+En **WUXEN** no construimos software por construir.
 
-## Líneas de negocio
+Convertimos problemas operativos y oportunidades de negocio en sistemas digitales claros, útiles y escalables.
 
-### Servicios a clientes
-Desarrollo de software a medida para empresas y emprendedores que necesitan ejecutar sin armar equipo técnico interno.
+Trabajamos con empresas que necesitan:
 
-### Productos propios
-SaaS, apps y plataformas con IA desarrolladas y comercializadas por WUXEN.
+- Lanzar un MVP.
+- Digitalizar una operación.
+- Automatizar procesos repetitivos.
+- Integrar herramientas.
+- Construir un producto tecnológico.
+- Reducir dependencia operativa mediante software.
 
-## Contacto
+---
 
-Email: wuxen.devs@gmail.com  
-Ubicación: Bogotá D.C., Colombia
+## 🛠️ Stack tecnológico
+
+<div align="center">
+
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb)
+![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai)
+![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter)
+
+</div>
+
+---
+
+## ⚙️ Cómo trabajamos
+
+```mermaid
+flowchart LR
+    A[Discovery] --> B[Alcance]
+    B --> C[Diseño técnico]
+    C --> D[Desarrollo]
+    D --> E[Pruebas]
+    E --> F[Despliegue]
+    F --> G[Soporte]
